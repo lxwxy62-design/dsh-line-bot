@@ -1,0 +1,31 @@
+/**
+ * Pure isomorphic delivery reason dictionary shared by server & client.
+ */
+export const DELIVERY_REASONS = Object.freeze({
+  "waiting-for-notification-window": "等待通知时间",
+  "desktop-notify-quiet-hours": "免打扰时段，本次桌面通知已跳过",
+  "waiting-for-channel": "通道未就绪，恢复后发送",
+  "delivery-in-progress": "正在处理，结果确认后更新",
+  "target-disabled-or-changed": "接收人或通知设置已变化",
+  "authorization-changed-or-expired": "授权已变化或通知已过期",
+  "interrupted-no-retry": "处理中断，请先核对；不会自动重发",
+  "target-conversation-not-ready": "对方会话未就绪，本次未发送",
+  "owner-conversation-not-ready": "本人通道未就绪，本次未发送",
+  "merged-into-newer-update": "已合并到后续通知",
+  "automatic-policy-hourly-limit": "已达到当前通知频率上限",
+  "notification-event-filtered": "该类型通知已关闭",
+  "notifications-disabled": "主动通知已关闭",
+  "host-automatic-policy-required": "业务授权待确认",
+  "target-not-enabled": "接收人或通知开关未开启",
+  "qq-not-connected": "QQ 尚未连接",
+  "cancelled-before-dispatch": "发送前已取消或过期",
+  "delivery-check-failed": "投递结果未确认，请先核对",
+  "delivery-uncertain-no-retry": "投递结果未确认，不会自动重发",
+  "weixin-stale-token": "微信授权已失效，请重新扫码接入",
+  "weixin-network-error": "微信网络连接异常",
+  "qq-delivery-unknown": "平台投递结果未确认，请查看手机是否已收到",
+  "channel-paused": "机器人已暂停",
+  "outbound-send-failed": "发送失败，请检查通道连接",
+  "provider-id-missing": "平台返回结果不完整，请先核对",
+  "check-target-results": "部分接收人的结果未确认",
+});

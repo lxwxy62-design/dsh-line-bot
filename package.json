@@ -1,0 +1,19 @@
+{
+  "name": "dsh-line-bot-workspace",
+  "version": "1.1.6",
+  "private": true,
+  "type": "module",
+  "description": "DSH Line Bot (WeChat & QQ channels for DeepSeek Harness) engineering source repository",
+  "scripts": {
+    "build:bundles": "node scripts/build-bundles.mjs",
+    "build": "node scripts/build-bundles.mjs && python scripts/build.py --skip-test",
+    "release": "python scripts/build.py --release",
+    "format": "prettier --write \"src/server/*.{js,mjs}\" \"src/client/*.{js,mjs}\" \"scripts/*.{js,mjs}\"",
+    "check:undef": "node scripts/check-undef.mjs",
+    "test": "node scripts/run-tests.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "prettier": "^3.5.3"
+  }
+}

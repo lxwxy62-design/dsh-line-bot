@@ -1,0 +1,7 @@
+node_modules/
+build/
+plugin.tgz
+*.exe
+*.tmp
+__pycache__/
+.impeccable/

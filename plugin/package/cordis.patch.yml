@@ -1,0 +1,3 @@
+- insert:
+    - id: shuangjin-dsh-weixin
+      name: '@shuangjin/dsh-weixin'
